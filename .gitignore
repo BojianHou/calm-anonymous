@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual envs
+venv/
+env/
+.venv/
+.python-version
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project artifacts (regenerable)
+checkpoints/
+models/
+data/
+logs/
+results/
+inference_results/
+lm_eval_results/
+figures/
+best_figures/
+best_figures_by_model/
+
+# Misc
+*.tmp
+*.bak
+nohup.out
+*.safetensors
+*.bin
+*.pt
+*.pth

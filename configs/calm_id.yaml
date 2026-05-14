@@ -1,0 +1,28 @@
+# Best CALM hyperparameters for the ID setting (MCQA → MCQA).
+# Reproduces Table 5 of the paper.
+
+per_model:
+  llama:
+    llama_model_path: allenai/Llama-3.1-Tulu-3-8B
+    low_lr: 0.01
+    up_lr:  1.0e-5
+    expected_conf_ece: 0.1752
+    expected_accuracy: 68.10
+  mistral:
+    llama_model_path: princeton-nlp/Mistral-7B-Base-SFT-DPO
+    low_lr: 0.01
+    up_lr:  1.0e-6
+    expected_conf_ece: 0.2525
+    expected_accuracy: 60.85
+  olmo:
+    llama_model_path: allenai/OLMo-2-1124-7B-DPO
+    low_lr: 0.01
+    up_lr:  1.0e-6
+    expected_conf_ece: 0.0862
+    expected_accuracy: 62.20
+  vicuna:
+    llama_model_path: lmsys/vicuna-7b-v1.5
+    low_lr: 0.01
+    up_lr:  1.0e-5
+    expected_conf_ece: 0.0376
+    expected_accuracy: 45.65

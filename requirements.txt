@@ -1,0 +1,27 @@
+# Core dependencies for CALM (extracted from environment.yaml)
+torch==2.7.0
+transformers==4.52.1
+peft==0.15.2
+accelerate==1.7.0
+bitsandbytes==0.46.0
+datasets==2.18.0
+tokenizers==0.21.1
+sentencepiece==0.1.99
+
+# Numerical / utilities
+numpy==1.26.4
+scipy==1.10.1
+scikit-learn==1.3.2
+pandas==2.0.3
+tqdm==4.66.2
+pyyaml==6.0.2
+
+# Evaluation
+lm-eval==0.4.12  # for language ability retention experiments
+
+# Visualization (reliability diagrams)
+matplotlib==3.7.4
+
+# Optional: experiment tracking
+tensorboard==2.14.0
+optuna==3.5.0

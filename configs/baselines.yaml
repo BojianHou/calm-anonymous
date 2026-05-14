@@ -1,0 +1,29 @@
+# Best hyperparameters for the baseline methods.
+
+regularization:                # Tables 6 of the paper
+  ood:
+    llama:   {lr: 1.0e-4, alpha: 1.0e-5}
+    mistral: {lr: 1.0e-3, alpha: 1.0e-5}
+    olmo:    {lr: 1.0e-4, alpha: 1.0e-6}
+    vicuna:  {lr: 1.0e-4, alpha: 1.0e-6}
+  id:
+    llama:   {lr: 1.0e-4, alpha: 1.0e-5}
+    mistral: {lr: 1.0e-4, alpha: 1.0e-5}
+    olmo:    {lr: 1.0e-4, alpha: 1.0e-5}
+    vicuna:  {lr: 1.0e-4, alpha: 1.0e-5}
+
+temperature_scaling:           # Table 7 of the paper
+  id:
+    llama:   {T: 2.1828}
+    mistral: {T: 6.4410}
+    olmo:    {T: 1.9804}
+    vicuna:  {T: 1.4170}
+  ood:
+    llama:   {T: 0.5316}
+    mistral: {T: 2.0007}
+    olmo:    {T: 1.4835}
+    vicuna:  {T: 0.8468}
+
+label_smoothing:               # ID only; OOD invalid (see paper §C.2)
+  learning_rate: 1.0e-4
+  epochs: 5

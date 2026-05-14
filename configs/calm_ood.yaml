@@ -1,0 +1,33 @@
+# Best CALM hyperparameters for the OOD setting (Alpaca → MCQA).
+# Reproduces Table 5 of the paper.
+#
+# Common settings:
+#   epochs: 5, batch_size: 16, weight_decay: 0.05
+#   QLoRA rank=64, alpha=32, dropout=0.01, float16, AdamW (beta=(0.9, 0.95))
+#   inner steps T=20, BOME coefficient eta=0.5, parameter clipping [-10, 10]
+
+per_model:
+  llama:
+    llama_model_path: allenai/Llama-3.1-Tulu-3-8B
+    low_lr: 0.01     # lower-level (model parameters)
+    up_lr:  1.0e-4   # upper-level (calibration hyperparameters)
+    expected_conf_ece: 0.1050
+    expected_accuracy: 64.45
+  mistral:
+    llama_model_path: princeton-nlp/Mistral-7B-Base-SFT-DPO
+    low_lr: 0.01
+    up_lr:  1.0e-6
+    expected_conf_ece: 0.0822
+    expected_accuracy: 51.60
+  olmo:
+    llama_model_path: allenai/OLMo-2-1124-7B-DPO
+    low_lr: 0.001
+    up_lr:  1.0e-4
+    expected_conf_ece: 0.0878
+    expected_accuracy: 58.95
+  vicuna:
+    llama_model_path: lmsys/vicuna-7b-v1.5
+    low_lr: 0.001
+    up_lr:  1.0e-5
+    expected_conf_ece: 0.0380
+    expected_accuracy: 44.95
