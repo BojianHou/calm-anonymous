@@ -4,7 +4,6 @@ This repository contains the official implementation of
 
 > **Beyond Post-Hoc Temperature Scaling: Bilevel Optimization for LLM Calibration**
 > Under review at COLM 2026.
-> [`docs/paper.pdf`](docs/paper.pdf)
 
 CALM is a training-time calibration framework for aligned large language models.
 It formulates calibration-oriented loss design as a bilevel optimization problem
@@ -57,7 +56,6 @@ calm/
 │   ├── calm_ood.yaml
 │   ├── calm_id.yaml
 │   └── baselines.yaml
-├── docs/paper.pdf
 ├── requirements.txt
 ├── LICENSE               # MIT
 └── README.md
